@@ -1,0 +1,5 @@
+import sys;sys.path.insert(0,'../kit')
+from capkit import *
+C=[("“Arre beta…",'W',.4,1.4),("itni raat ko,\nlift mein akeli?”",'W',1.65,3.85),("“Mummy… neeche\nreh gayi.”",'B',4.1,6.6),("“MADAM!",'Y',6.95,7.65),("Aap kisse baat\nkar rahi hain?”",'Y',7.7,9.45),("“Bhaiya? Is\nbachchi se…”",'W',9.6,12.5),("“Madam… camera mein",'Y',12.75,14.9),("aap AKELI hain.”",'R',15.0,16.2,92),("“Nahi… woh mere\nsaamne khadi hai!”",'W',16.4,18.7),("“Didi… guard uncle",'B',18.9,20.5),("jhooth bol rahe hain.”",'B',20.55,22.0),("“Lift rokiye!",'Y',22.2,23.4),("Terahvi manzil par\nMAT utarna!”",'R',23.45,25.2,88),("“Lift… ruk kyun\nnahi rahi?!”",'W',25.3,27.6),("“Guard uncle toh…",'B',28.2,29.5),("pichhle saal hi\nMAR GAYE.”",'R',29.6,31.25,92),("“Usse… kyun bataya…",'R',31.5,33.0,84),("BETI?”",'R',33.1,34.0,110),("“DARWAZA BAND KARO!”",'W',36.0,37.85),("“Ek jagah aur\nkhaali hai…",'B',41.6,43.9),("tum aaoge?”",'R',44.1,45.0,100)]
+small=len(sys.argv)>3
+finish(sys.argv[1],'aud/mix.wav',sys.argv[2],C,47.6,45.1,1330,'Lift mein kaun hai?',small=small,work='out/cap')

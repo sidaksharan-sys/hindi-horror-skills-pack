@@ -1,0 +1,1 @@
+for f in "$@"; do echo "== $f $(ffprobe -v error -show_entries format=duration -of csv=p=0 $f)"; ffmpeg -i $f -af silencedetect=n=-38dB:d=0.35 -f null - 2>&1 | grep -oE "silence_(start|end): [0-9.]+" | tr '\n' ' '; echo; done

@@ -1,0 +1,16 @@
+{
+  "title": "Peeche se naam",
+  "characters": {
+    "revati": {"skin": [224, 172, 140], "shawl": [170, 24, 40], "hair": [18, 12, 12], "ghost": false},
+    "saas":   {"skin": [210, 160, 128], "shawl": [24, 92, 84], "hair": [200, 200, 200], "ghost": false},
+    "sugna":  {"skin": [150, 165, 180], "shawl": [40, 40, 60], "hair": [10, 10, 14], "ghost": true}
+  },
+  "lines": [
+    {"text": "Raat ko koi peeche se naam pukare, to mudna mat.", "voice": "रात को कोई पीछे से नाम पुकारे, तो मुड़ना मत।", "location": "courtyard", "character": null, "scare": false},
+    {"text": "Meri saas ne mujhe ye pehli raat hi bata diya tha.", "voice": "मेरी सास ने मुझे ये पहली रात ही बता दिया था।", "location": "room", "character": "saas", "expression": "calm"},
+    {"text": "Us raat aangan se awaaz aayi... Revati!", "voice": "उस रात आंगन से आवाज़ आई... रेवती!", "location": "courtyard", "character": "revati", "expression": "scared"},
+    {"text": "Awaaz bilkul meri saas ki thi.", "voice": "आवाज़ बिल्कुल मेरी सास की थी।", "location": "door", "character": null},
+    {"text": "Par saas to mere saamne so rahi thi.", "voice": "पर सास तो मेरे सामने सो रही थी।", "location": "room", "character": "revati", "expression": "shock"},
+    {"text": "Maine mudkar dekha...", "voice": "मैंने मुड़कर देखा...", "location": "well", "character": "sugna", "expression": "creepy", "scare": true}
+  ]
+}

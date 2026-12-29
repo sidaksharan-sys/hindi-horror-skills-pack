@@ -1,0 +1,211 @@
+KathaLok | Saare prompts (copy paste ke liye)
+[ ] wali jagah par apni kahani ki baat likho.
+
+==================================================
+PROMPT 1: 5 kahani ke idea
+==================================================
+Tum Hindi horror reels ke writer ho. Mujhe Instagram reel ke liye 5 daravni kahaniyon ke idea do.
+
+Niyam:
+- 80 se 100 second ki reel, 2 se 4 character.
+- Bhoot saaf dikhna chahiye aur uski ek alag, yaad rehne wali pehchan ho.
+- Kahani kisi aam gharelu cheez se shuru ho (jaise roti, ghoonghat, darwaza).
+- Pehli line sunte hi dar lage.
+- Aakhir mein ek twist aur ek adhoora sawaal ho, jisse log Part 2 ke liye follow karein.
+- Kahani original ho, kisi film ya reel ki copy nahi.
+- Ye topic mat dena, main bana chuka hoon: [apne purane topic likho]
+
+Har idea ke liye sirf ye likho: naam, pehli line (Hindi mein), bhoot ki pehchan, twist, aakhri sawaal.
+End mein batao sabse daravna kaun sa hai aur kyun. Poori script abhi mat likhna.
+
+==================================================
+PROMPT 2: Multi-voice script
+==================================================
+Is idea par Hindi horror reel ki poori script likho: [idea yahan likho]
+
+Format:
+- Bhasha Devanagari Hindi. Aasaan, bolchaal wali.
+- Lambai 80 se 100 second, 150 se 190 shabd.
+- Har line ke aage bolne wale ka naam: NARRATOR, BHOOT, MAA wagairah. Zyada se zyada 4 awaazein.
+- Har line mein ElevenLabs ke audio tag English mein square bracket mein do, jaise [scared], [crying], [shouting], [laughs]. [whisper] tag mat use karna, awaaz bahut dheemi ho jaati hai.
+- Rukne ke liye "…" lagao.
+
+Kahani:
+- 0-3 sec: sabse ajeeb baat. Koi namaste ya intro nahi.
+- 8 sec se pehle bhoot ka pehla jhatka.
+- Har 8-10 sec mein naya dar.
+- Beech mein ek chhota clue, jiska matlab end mein samajh aaye.
+- End: twist + adhoora sawaal jiska jawab log comment mein likhein. Jawab Part 2 ke liye bachao.
+
+Script ke baad ek table do: har line par screen mein kya dikhega.
+Phir khud check karo: kahan bore ho raha hai? Us line ko aur tez karke final script do.
+
+==================================================
+PROMPT 3: Darta hua ladka (narrator)
+==================================================
+Young Indian man, around 20, native Hindi speaker with a soft North Indian village accent. Slightly breathy, frightened but clear voice, medium-low pitch, slow pace with tense pauses, as if telling a secret he is scared to say. Studio quality, close microphone, no background noise.
+
+==================================================
+PROMPT 4: Bhoot bhabhi
+==================================================
+Indian woman in her late twenties, native Hindi speaker. Very sweet, polite and calm voice with something deeply wrong underneath. Slow, smooth, slightly hollow tone, small smile in the voice, long pauses between words. Never shouts. Studio quality, no background noise.
+
+==================================================
+PROMPT 5: Dari hui Maa
+==================================================
+Indian mother around 55, native Hindi speaker from a village. Low, tired, trembling voice, hiding guilt and fear. Speaks softly but every word is clear. Studio quality, no background noise.
+
+==================================================
+PROMPT 6: Hero ka chehra
+==================================================
+Stylized 3D animated horror film character, NOT a real person. Head and neck portrait of a [20 year old Indian village young man], exact front view, looking straight at camera, centered. Large round expressive frightened eyes, slightly exaggerated long face, detailed skin texture with pores, short curly black hair, thin moustache. Mouth closed, eyes fully open, ears visible. Soft even studio light, no hard shadows, plain flat bright green background, no text. Square 1:1, high resolution.
+
+==================================================
+PROMPT 7: Bhoot ka chehra (muh band)
+==================================================
+Stylized 3D animated horror film character, NOT a real person. Head and neck portrait of a [ghost bride], exact front view, looking straight at camera, centered. Pale grey-white cracked skin, very large round eyes fully white with a tiny black pupil, dark sunken eye sockets, unnaturally wide closed smile, [red bindi, big gold nose ring]. Black hair pulled back so the whole face is visible. Soft even studio light, plain flat bright green background, no text. Square 1:1, high resolution.
+
+==================================================
+PROMPT 8: Bhoot ka chehra (muh khula)
+==================================================
+Use the attached face as reference. Same character, same angle, same light, same size in frame. Only change the mouth: opened impossibly wide from ear to ear, long uneven yellow teeth, dark inside. Eyes stay fully white with tiny pupils. No blood. Plain flat bright green background, no text. Square 1:1.
+
+==================================================
+PROMPT 9: Maa ya bujurg ka chehra
+==================================================
+Stylized 3D animated film character, NOT a real person. Head and neck portrait of an [elderly Indian village mother, 55 years], exact front view, looking straight at camera, centered. Very large sad worried eyes, deep wrinkles, black and grey hair with middle parting, small red bindi. Mouth closed. Soft even studio light, plain flat bright green background, no text. Square 1:1, high resolution.
+
+==================================================
+PROMPT 10: Khadi body
+==================================================
+Stylized 3D animated film character, NOT a real person, same face as reference. [Indian village young man], full body front view, standing straight, slim natural proportions, [off-white wrinkled cotton kurta with buttons, loose pajama, blue striped gamcha hanging loosely on shoulders], neck visible, bare feet. Arms relaxed, slightly away from body, detailed hands with five fingers. Soft even studio light, plain flat bright green background, no shadow, no text, entire body in frame. Vertical 9:16.
+
+==================================================
+PROMPT 11: Bhaagta hua
+==================================================
+Stylized 3D animated film character, NOT a real person, same face as reference. [Indian village young man in off-white kurta pajama and blue striped gamcha], running fast straight toward camera in fear, one knee up, arms swinging, clothes flying back. Full body front view, five fingers on each hand. Soft even light, plain flat bright green background, no shadow, no text, entire body in frame. Vertical 9:16.
+
+==================================================
+PROMPT 12: Baithi hui
+==================================================
+Stylized 3D animated film character, NOT a real person, same face as reference. [Elderly Indian village woman] sitting cross-legged, front view, [mustard yellow cotton saree with small maroon print, pallu over head], hands resting in lap, red and gold bangles, wrinkled brown skin. Very detailed fabric folds. Soft even light, plain flat bright green background, no shadow, no text, entire body in frame. Vertical 9:16.
+
+==================================================
+PROMPT 13: Bhoot ki body, peeche se
+==================================================
+Stylized 3D animated horror film character, NOT a real person. Full body seen exactly from behind, standing straight, [woman in a deep red Indian bridal saree with gold paisley print and wide gold border, matching half-sleeve blouse], natural slim proportions. Hair tied up in a bun, neck and shoulders clearly visible. Both arms hanging down, slightly away from body, pale grey-blue cracked skin, long thin fingers, dark nails, many red glass bangles. Bare feet with heels to camera, gold anklets. Very detailed fabric folds, soft even studio light, plain flat bright green background, no shadow, no text, entire body in frame. Vertical 9:16.
+
+==================================================
+PROMPT 14: Bhoot ka haath
+==================================================
+Stylized 3D animated horror film close-up, NOT a real person. One female hand and forearm, fingers spread and reaching toward camera, pale grey-blue cracked skin, dark veins, long thin bony fingers, long dirty dark nails, [faded bridal mehndi, red and gold glass bangles on wrist]. Exactly five fingers. Soft even light, plain flat bright green background, no shadow, no text, full hand in frame. Vertical 9:16.
+
+==================================================
+PROMPT 15: Pair ka close-up
+==================================================
+Stylized 3D animated horror film close-up, NOT a real person. Two bare female feet seen exactly from behind, heels facing camera, standing. Pale grey-blue cracked skin, dirty heels, detailed ghungroo gold anklets, [dark purple finger-shaped marks around both ankles]. Bottom edge of red saree with gold border visible on top. Soft even light, plain flat bright green background, no shadow, no text. Vertical 9:16.
+
+==================================================
+PROMPT 16: Koi bhi khaas haath
+==================================================
+Stylized 3D animated film close-up, NOT a real person. Only one [elderly Indian woman's] hand [making a silence gesture, index finger pointing straight up, other fingers folded], back of hand facing camera, wrinkled brown skin, veins, red and gold bangles, yellow saree sleeve. No face. Exactly five fingers. Soft even light, plain flat bright green background, no shadow, no text. Vertical 9:16.
+
+==================================================
+PROMPT 17: Haath mein koi cheez
+==================================================
+Stylized 3D animated film close-up, NOT a real person. Two young male brown hands holding [a shiny old brass lota full of water], seen from above, tense fingers, off-white kurta sleeves. Exactly five fingers on each hand. Soft even light, plain flat bright green background, no shadow, no text. Vertical 9:16.
+
+==================================================
+PROMPT 18: Bahar ki jagah (background)
+==================================================
+Stylized 3D animated horror film background, no people. [Old Indian village courtyard at night], mud houses with broken tiled roofs, one dead tree with twisted branches, old well, blue moonlight, thin fog near the ground. Eye level camera, empty open ground in the lower part for characters. Very detailed, no text. Vertical 9:16, high resolution.
+
+==================================================
+PROMPT 19: Deewar ya farsh ka texture
+==================================================
+Seamless texture photo style, flat front view, fills the whole frame edge to edge. [Old cracked reddish mud wall of an Indian village kitchen with smoke stains]. Even light, no shadows from outside, no objects, no perspective, no text. High resolution.
+
+==================================================
+PROMPT 20: Darwaza
+==================================================
+Stylized 3D film prop, exact flat front view. [Old heavy Indian wooden double door with iron nails, rusted chain latch, deep scratch marks], fills the whole frame, both door panels equal width, seam exactly in the center. Even light, no wall, no text. Vertical, high resolution.
+
+==================================================
+PROMPT 21: Kapda ya baal ka texture
+==================================================
+Flat top view texture, fills the whole frame edge to edge. [Deep red silk saree cloth with small gold paisley print and a wide gold zari border on the left side]. Fine thread detail, even light, no folds, no text. High resolution.
+
+==================================================
+PROMPT 22: Master prompt (mp3 aur saari images ke saath bhejo)
+==================================================
+Meri files se ek vertical 3D animated horror reel banao. Mujhe coding nahi aati, isliye saara kaam tum karo aur jawab aasaan Hinglish mein do.
+
+FILES: ek Hindi voice mp3 (multi-voice), characters ke chehre, body, haath, pair, jagah aur texture ki images. Script: [poori script paste karo]
+
+VIDEO: 1080x1920, 30 fps, mp4 (H.264). Lambai voice jitni.
+
+KAISE BANANA HAI:
+1. three.js ka asli 3D scene banao, headless Chrome mein frame by frame render karo, ffmpeg se jodo. Sirf images par zoom-pan mat karna.
+2. Chehre: green background hatao, image se depth nikalkar 3D relief mesh banao, normal map lagao. Aankhein alag 3D gole hon jo ghoomein aur palak jhapkein. Muh voice ke volume se khule-band ho. Sir 15-25 degree se zyada na ghoome, warna chehra tootega.
+3. Body, haath, pair: meri cut-out images se relief mesh banao. Chalna, saans, kapde, ungliyan aur gamcha/pallu hilna mesh ko mod kar dikhao. Body ko simple shapes se mat banana.
+4. Kamre asli 3D mein banao: meri deewar, farsh, darwaza ke texture, aur props (matka, lota, chulha, khaat, laalten). Bahar ke liye meri background image, uske aage chalta hua kohra.
+5. Light: ek garam laalten jaisi main light, peeche se neeli chaand ki light, soft shadows, ambient occlusion, halka bloom, vignette. Andhera ho par chehra hamesha saaf dikhe.
+6. Voice se har shabd ka time nikalo. Shots aur captions usi time par rakho.
+7. Har 1.5 se 3 second mein naya shot. Wide, close-up, bahut close, pair, haath, peeche se, neeche se: sab milao. Camera kabhi poora ruka na ho.
+8. Har shot mein kam se kam 3 cheezein hilein: character + kapda/baal + hawa (dhool, patte, kohra, chingari).
+9. Captions: Devanagari, ek baar mein 1 se 4 shabd, mota font, kaala outline, har character ka alag rang, screen ke neeche ke 15-20% se upar.
+10. Sound: hawa, jheengur, kadam, darwaza, dil ki dhadkan, jhatke par gehri dhamak. Sab tum khud banao, kisi ka gaana mat lena. Voice hamesha sabse saaf.
+
+KAAM KA TAREEKA:
+- Pehle mujhe shot list do: samay, kya dikhega, camera, kya hilega.
+- Phir 8-10 shots ki photos dikhao. Meri haan ke baad pehle 10 second ka sample sound ke saath do.
+- Sample approve hone ke baad hi poori video render karo. Render chhote tukdon mein karo, taaki rukne par sab dobara na karna pade.
+- Bhejne se pehle khud check karo: tooti ungliyan, gardan mein gap, hawa mein latakti cheez, kaala ya ruka hua frame, captions ki spelling.
+- Agar koi image kam hai ya kharab hai to pehle batao aur uska prompt do.
+
+==================================================
+PROMPT 23: Photos ke baad, sample maango
+==================================================
+Photos theek hain. Ab pehle 10 second ka sample do, awaaz, sound aur captions ke saath. Movement zyada rakho: character chale, saans le, palak jhapke, kapde aur baal hilein, camera chale. Sample full quality mein ho, taaki main final ka andaza laga sakun.
+
+==================================================
+PROMPT 24: Sample ke baad, poori video
+==================================================
+Sample approve hai. Ab poori video isi quality aur isi movement ke saath banao. Baaki har shot mein bhi sample jitni hi detail aur movement ho. Poori video khud check karke bhejo, aur saath mein cover image bhi do.
+
+==================================================
+PROMPT 25: Movement badhwana
+==================================================
+Is sample mein movement kam hai. Har shot ko dobara animate karo:
+- Chalte waqt: kadam, kamar, kandhe, haath aur kapde sab hilein, kadam par halki dhool ude.
+- Khade ya baithe waqt: saans, palak, aankhon ki harkat, ungliyan, bolte hue sir.
+- Hawa: baal, pallu, kohra, patte.
+- Camera: dheere paas jaye, jhatke par halka hile.
+- Har shot mein ek achanak harkat ho (gardan ka jhatka, aankh ka ghoomna, haath ka aana).
+Naya 10 second ka sample do.
+
+==================================================
+PROMPT 26: Chhoti details badhwana
+==================================================
+Har shot ko zoom karke khud dekho aur details sudharo: baal patle aur alag-alag dikhein, kapde mein silvat aur dhaage, skin par texture, maathe par paseena, choodi aur payal mein chamak, deewar par daag. Tooti ungli, gardan ka gap, ya do cheezein ek doosre ke andar ghusi hon to theek karo. Pehle aur baad ki photo saath mein dikhao.
+
+==================================================
+PROMPT 27: Cover
+==================================================
+Is video ka cover banao, 1080x1920 jpg. Sabse daravne chehre wala frame lo, bina caption ke. Chehra poora dikhe. Neeche bade Devanagari text mein: "[भाभी का चेहरा पीछे क्यों?]", do line mein, ek line cream aur ek peeli, mota kaala outline. Chhota laal label: "[कहानी का नाम • भाग 1]". Text chehre ko na dhake aur Instagram grid crop mein bhi poora dikhe.
+
+==================================================
+PROMPT 28: Teeno platform ke caption
+==================================================
+Is kahani ke liye caption likho, Devanagari Hindi mein: [script paste karo]
+
+Instagram: pehli line hook, 2 line kahani, ek sawaal jiska jawab comment mein aaye, follow karne ki line, 3 hashtag.
+Facebook: thoda lamba, haan ya na wala sawaal, dost ko bhejne ki line.
+YouTube Shorts: title 60-70 akshar, description, 10 tags.
+Saath mein ek pinned comment do jo log ko apna andaza likhne par majboor kare.
+Twist mat kholna. Likhna ki kahani kaalpanik hai. Jhoothe daave mat karna.
+
+==================================================
+PROMPT 29: Project bachana
+==================================================
+Is project ki saari files (code, characters, textures, sound) ek zip mein do, aur ek chhoti README likho ki isse Part 2 kaise banana hai. Part 2 mein main ye zip, nayi script aur nayi mp3 dunga.
